@@ -480,6 +480,7 @@
     const SERVICES = [
       {
         num: '01',
+        url: 'https://ucplan.org',
         icon: 'graduation-cap',
         zhTitle: 'UC 升学与转学规划',
         enTitle: 'UC & Transfer Planning',
@@ -488,6 +489,7 @@
       },
       {
         num: '02',
+        url: 'https://bounty.ucplan.org',
         icon: 'bot',
         zhTitle: '企业 AI 数字员工验收',
         enTitle: 'AI Agent Evaluation',
@@ -496,6 +498,7 @@
       },
       {
         num: '03',
+        url: 'https://verifycites.com',
         icon: 'shield-check',
         zhTitle: '验证引用核查',
         enTitle: 'Citation Verification',
@@ -504,6 +507,7 @@
       },
       {
         num: '04',
+        url: 'https://szzxli.github.io/soc-home-lab/',
         icon: 'terminal',
         zhTitle: '网络安全开源工具',
         enTitle: 'Cybersecurity Labs',
@@ -781,7 +785,7 @@
       });
 
       document.getElementById('flagship-grid').innerHTML = SERVICES.map((s) => `
-        <div class="group flex flex-col justify-between bg-paper p-7 transition hover:bg-ivory dark:bg-obsidian-950 dark:hover:bg-obsidian-900">
+        <a href="${s.url}" target="_blank" rel="noopener noreferrer" class="group flex flex-col justify-between bg-paper p-7 transition hover:bg-ivory dark:bg-obsidian-950 dark:hover:bg-obsidian-900">
           <div>
             <div class="flex items-center justify-between">
               <span class="font-editorial text-2xl font-normal italic text-brass/80 dark:text-brass-light/80">${s.num}</span>
@@ -789,8 +793,9 @@
             </div>
             <h3 class="font-editorial mt-6 text-lg font-semibold text-stone-900 dark:text-[#F4F1EA]">${lang === 'zh' ? s.zhTitle : s.enTitle}</h3>
             <p class="mt-2.5 text-sm leading-[1.75] text-stone-600 dark:text-slate-400">${lang === 'zh' ? s.zhDesc : s.enDesc}</p>
+            <span class="mt-4 inline-flex items-center gap-1 text-[13px] font-medium text-brass-muted dark:text-brass-light">${lang === 'zh' ? '访问站点' : 'Visit Site'} <span aria-hidden="true">\u2197</span></span>
           </div>
-        </div>
+        </a>
       `).join('');
 
       const cats = Array.from(new Set(PROJECTS.map((p) => lang === 'zh' ? p.categoryZh : p.categoryEn)));
