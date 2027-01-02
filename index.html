@@ -162,7 +162,7 @@
             </p>
 
             <div class="mt-9 flex flex-wrap items-center gap-3.5">
-              <a href="#projects" class="inline-flex items-center gap-2 rounded-md bg-stone-900 px-6 py-3 text-sm font-medium tracking-wide text-ivory transition hover:bg-stone-800 dark:bg-[#ECE8DF] dark:text-obsidian-950 dark:hover:bg-white">
+              <a href="#services" class="inline-flex items-center gap-2 rounded-md bg-stone-900 px-6 py-3 text-sm font-medium tracking-wide text-ivory transition hover:bg-stone-800 dark:bg-[#ECE8DF] dark:text-obsidian-950 dark:hover:bg-white">
                 <span data-i18n="ctaProjects">访问产品与工具</span>
                 <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
               </a>
@@ -237,6 +237,16 @@
     </section>
 
     <!-- Editorial Principle & Portrait Spread -->
+    <!-- Visitor journey: who -> flagships -> ecosystem -> contact -->
+    <nav aria-label="Page journey" class="border-b border-stonewarm/90 bg-ivory/80 dark:border-slate-800/80 dark:bg-obsidian-950/60">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-3 gap-y-2 px-4 py-4 text-xs font-medium tracking-wide text-stone-500 sm:px-6 lg:px-8 dark:text-slate-400">
+        <a href="#perspective" class="transition hover:text-brass"><span class="text-brass">01</span> <span data-i18n="journey1">认识我</span></a><span aria-hidden="true">→</span>
+        <a href="#services" class="transition hover:text-brass"><span class="text-brass">02</span> <span data-i18n="journey2">核心主站</span></a><span aria-hidden="true">→</span>
+        <a href="#projects" class="transition hover:text-brass"><span class="text-brass">03</span> <span data-i18n="journey3">全部项目</span></a><span aria-hidden="true">→</span>
+        <a href="#contact" class="transition hover:text-brass"><span class="text-brass">04</span> <span data-i18n="journey4">联系合作</span></a>
+      </div>
+    </nav>
+
     <section id="perspective" class="border-b border-stonewarm/90 bg-paper/70 py-14 sm:py-20 dark:border-slate-800/80 dark:bg-obsidian-900/40">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
@@ -283,6 +293,7 @@
           </p>
         </div>
         <div class="mt-10 grid gap-6 lg:grid-cols-2" id="flagship-grid"></div>
+        <p class="mt-10 text-sm"><a href="#projects" class="font-medium text-brass-muted transition hover:text-brass dark:text-brass-light"><span data-i18n="nextEcosystem">继续看全部项目与开源证据</span> ↓</a></p>
       </div>
     </section>
 
@@ -309,6 +320,7 @@
             <a href="https://github.com/szzxli" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-stone-500 transition hover:text-brass dark:text-slate-400 dark:hover:text-brass-light">github.com/szzxli ↗</a>
           </div>
           <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-5" id="repos-grid"></div>
+          <p class="mt-10 text-sm"><a href="#contact" class="font-medium text-brass-muted transition hover:text-brass dark:text-brass-light"><span data-i18n="nextContact">有合作想法？直接联系我</span> ↓</a></p>
         </div>
       </div>
     </section>
@@ -400,7 +412,7 @@
         navProjects: '产品与工具',
         navContact: '联系方式',
         navCustomize: '配置 / 部署',
-        ctaProjects: '访问产品与工具',
+        ctaProjects: '访问产品与工具', journey1: '认识我', journey2: '核心主站', journey3: '全部项目', journey4: '联系合作', nextEcosystem: '继续看全部项目与开源证据', nextContact: '有合作想法？直接联系我',
         ctaContact: '联系合作',
         ctaDeploy: 'GitHub 部署',
         metaEmail: '邮箱',
@@ -440,7 +452,7 @@
         navProjects: 'Platforms & Tools',
         navContact: 'Contact',
         navCustomize: 'Customize / Deploy',
-        ctaProjects: 'Explore Platforms',
+        ctaProjects: 'Explore Platforms', journey1: 'About', journey2: 'Flagships', journey3: 'All Projects', journey4: 'Contact', nextEcosystem: 'Continue to all projects and open-source proof', nextContact: 'Have a collaboration in mind? Contact me',
         ctaContact: 'Get in Touch',
         ctaDeploy: 'GitHub Deploy',
         metaEmail: 'Email',
