@@ -799,7 +799,7 @@
         if (t[key]) el.textContent = t[key];
       });
 
-      document.getElementById('services-grid').innerHTML = SERVICES.map((s) => `
+      document.getElementById('flagship-grid').innerHTML = SERVICES.map((s) => `
         <div class="group flex flex-col justify-between bg-paper p-7 transition hover:bg-ivory dark:bg-obsidian-950 dark:hover:bg-obsidian-900">
           <div>
             <div class="flex items-center justify-between">
@@ -960,7 +960,7 @@
       });
 
       const filtered = PROJECTS.filter((p) => activeFilter === 'all' || (lang === 'zh' ? p.categoryZh : p.categoryEn) === activeFilter);
-      document.getElementById('projects-grid').innerHTML = filtered.map((p) => `
+      document.getElementById('pillars-grid').innerHTML = filtered.map((p) => `
         <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="group relative flex flex-col justify-between rounded-xl border border-stonewarm bg-ivory/60 p-7 transition hover:-translate-y-0.5 hover:border-brass/60 hover:bg-paper hover:shadow-[0_14px_34px_-22px_rgba(24,24,27,0.28)] dark:border-slate-800 dark:bg-obsidian-900/70 dark:hover:border-brass-light/50 dark:hover:bg-obsidian-900">
           <div>
             <div class="flex items-center justify-between gap-3">
@@ -977,6 +977,18 @@
             <span class="tracking-wide">${t.visitLabel}</span>
             <i data-lucide="arrow-up-right" class="h-4 w-4 text-brass transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5 dark:text-brass-light"></i>
           </div>
+        </a>
+      `).join('');
+
+
+      document.getElementById('repos-grid').innerHTML = PUBLIC_REPOS.map((r) => `
+        <a href="${r.url}" target="_blank" rel="noopener noreferrer" class="group rounded-xl border border-stonewarm bg-ivory/60 p-5 transition hover:border-brass/60 hover:bg-paper dark:border-slate-800 dark:bg-obsidian-900/70 dark:hover:border-brass-light/50">
+          <div class="flex items-center justify-between gap-2">
+            <span class="truncate font-mono text-sm font-medium text-stone-900 group-hover:text-brass-muted dark:text-[#F4F1EA] dark:group-hover:text-brass-light">${r.name}</span>
+            <i data-lucide="arrow-up-right" class="h-4 w-4 shrink-0 text-brass dark:text-brass-light"></i>
+          </div>
+          <p class="mt-1 text-[11px] font-medium uppercase tracking-[0.14em] text-brass-muted dark:text-brass-light">${lang === 'zh' ? r.badgeZh : r.badgeEn}</p>
+          <p class="mt-2 text-sm leading-[1.7] text-stone-600 dark:text-slate-400">${lang === 'zh' ? r.descZh : r.descEn}</p>
         </a>
       `).join('');
 
