@@ -756,7 +756,7 @@
       document.getElementById('card-role').textContent = lang === 'zh' ? 'AI智能体实践者' : 'AI Agent Practitioner';
       document.getElementById('card-location').textContent = config.location;
       document.getElementById('contact-address-line').textContent = config.location;
-      document.getElementById('card-github-link').textContent = repoName;
+      document.getElementById('card-github-link').textContent = `github.com/${ghUser}`;
       document.getElementById('card-github-link').href = `https://github.com/${ghUser}`;
       document.getElementById('card-copy-email').textContent = config.email;
       document.getElementById('card-copy-wechat').textContent = config.wechat;
@@ -770,7 +770,7 @@
       document.getElementById('card-linkedin-link').href = liUrl;
       document.getElementById('card-linkedin-link').textContent = liShort;
       document.getElementById('contact-linkedin-link').href = liUrl;
-      document.getElementById('contact-linkedin-link').querySelector('span span').textContent = `LinkedIn · ${liUrl.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '')}`;
+      document.getElementById('contact-linkedin-link').querySelector('span span').textContent = `LinkedIn · ${liShort}`;
       document.getElementById('footer-name').textContent = lang === 'zh' ? config.name : config.enName;
       document.getElementById('footer-year').textContent = new Date().getFullYear();
 
