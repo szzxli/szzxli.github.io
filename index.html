@@ -80,8 +80,17 @@
       transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
     }
   </style>
-</head>
+<style>
+    :focus-visible { outline: 2px solid #9A7B3F; outline-offset: 2px; border-radius: 2px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .fade-in { animation: none; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+  </head>
 <body class="bg-ivory text-stone-900 dark:bg-obsidian-950 dark:text-[#ECE8DF] antialiased selection:bg-stone-900 selection:text-ivory dark:selection:bg-[#D4B06A] dark:selection:text-obsidian-950">
+  <a href="#top" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-stone-900 focus:px-4 focus:py-2 focus:text-sm focus:text-ivory">Skip to content</a>
 
   <!-- Toast -->
   <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[100] hidden items-center gap-2 rounded-full border border-stone-700/20 bg-stone-900 px-5 py-2.5 text-sm font-medium text-ivory shadow-xl dark:border-[#C9A86A]/30 dark:bg-[#ECE8DF] dark:text-obsidian-950">
@@ -240,10 +249,10 @@
     <!-- Visitor journey: who -> flagships -> ecosystem -> contact -->
     <nav aria-label="Page journey" class="border-b border-stonewarm/90 bg-ivory/80 dark:border-slate-800/80 dark:bg-obsidian-950/60">
       <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-3 gap-y-2 px-4 py-4 text-xs font-medium tracking-wide text-stone-500 sm:px-6 lg:px-8 dark:text-slate-400">
-        <a href="#perspective" class="transition hover:text-brass"><span class="text-brass">01</span> <span data-i18n="journey1">认识我</span></a><span aria-hidden="true">→</span>
-        <a href="#services" class="transition hover:text-brass"><span class="text-brass">02</span> <span data-i18n="journey2">核心主站</span></a><span aria-hidden="true">→</span>
-        <a href="#projects" class="transition hover:text-brass"><span class="text-brass">03</span> <span data-i18n="journey3">全部项目</span></a><span aria-hidden="true">→</span>
-        <a href="#contact" class="transition hover:text-brass"><span class="text-brass">04</span> <span data-i18n="journey4">联系合作</span></a>
+        <a href="#perspective" class="transition hover:text-brass"><span class="text-brass-muted dark:text-brass-light">01</span> <span data-i18n="journey1">认识我</span></a><span aria-hidden="true">→</span>
+        <a href="#services" class="transition hover:text-brass"><span class="text-brass-muted dark:text-brass-light">02</span> <span data-i18n="journey2">核心主站</span></a><span aria-hidden="true">→</span>
+        <a href="#projects" class="transition hover:text-brass"><span class="text-brass-muted dark:text-brass-light">03</span> <span data-i18n="journey3">全部项目</span></a><span aria-hidden="true">→</span>
+        <a href="#contact" class="transition hover:text-brass"><span class="text-brass-muted dark:text-brass-light">04</span> <span data-i18n="journey4">联系合作</span></a>
       </div>
     </nav>
 
